@@ -1,0 +1,369 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 70vh;
+    background-image: url("office9.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header{
+    display: flex;
+}
+.header .logo{
+    height: 70px;
+    width: 70px;
+    margin: 10px 0 0 8px;
+}
+.header h2{
+    color: #3a8cdf;
+}
+.container button{
+    height: 30px;
+    width: 120px;
+    margin-right: 30px;
+    background-color: #1a7cdd;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+}
+.container button:hover{
+    background-color: #0a68c6;
+    color: #bebaba;
+    scale:calc(.98);
+}
+.container .text{
+    width: 300px;
+    align-items: center;
+    padding-top: 40px;
+    margin-left: 40px;
+}
+.container .text h1{
+    color: #020a06;
+}
+.container .text p{
+    color: #031314e7;
+}
+
+.container2{
+    margin-top: 50px;
+}
+.typing .img2{
+    height: 400px;
+    width:  800px;
+}
+.container2 .typing{
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+}
+
+.container2 .txt{
+    margin-left: 20px;
+    width: 400px;
+}
+.container2 button{
+     height: 30px;
+    width: 120px;
+    margin-right: 20px;
+    background-color: rgb(26, 124, 221);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+}
+.container2 button:hover{
+    background-color: #0a68c6;
+    color: #bebaba;
+    scale:calc(.98);
+}
+.container3{
+    width:100%;
+    height: 60vh;
+    margin-top: 50px;
+    background-image: url("office1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.main-img .text{
+    text-align: center;
+    padding-top: 20px;
+    color: rgb(12, 94, 217);
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+}
+.container3 .box1{
+    width: 220px;
+    height: 260px;
+    margin-top:10px;
+    border-radius: 10px;
+    box-shadow: 1px .5px 10px  black;
+    background-color: rgb(198, 191, 191);
+}
+.container3 .box1 .img1{
+    width: 100%;
+    height: 130px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.content-text {
+    text-align: center;
+}
+.content-text .para1{
+    font-size: 18px;
+    font-weight: bold
+}
+.content-text .para2{
+    font-size: 12px;
+}
+
+.container4{
+    margin-top: 50px;
+    background-color: #bcb4b4;
+}
+.container4 .contents{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.text h3{
+    width: 500px;
+    font-size: 22px;
+}
+.text h3 span{
+    color:#0c5ed9;
+}
+.contents .images{
+    display: flex;
+    margin-left: 10px;
+}
+
+.contents .image1 img{
+    width: 120px;
+    height: 200px;
+    margin-top: 130px;
+}
+.contents .image2 img{
+    width: 200px;
+    height: 300px;
+    margin: 30px 20px 0 20px;
+}
+
+.container5{
+    margin-top: 50px;
+    width: 100%;
+    height: 70vh;
+    background-image: url("office9.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.container5 .type{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding-left: 80px;
+}
+.type .heading h2{
+    margin: 30px;
+}
+.container5 .type p{
+    margin: 30px 0 5px 60px;
+    width: 400px;
+}
+.type .para .client{
+    color: #0c5ed9;
+    font-weight: 800;
+}
+.container6{
+    margin-top: 50px;
+}
+.container6 .image3{
+    width: 200px;
+    height: 200px;
+    display: flex;
+
+}
+.container6 .image3 .pic1{
+    padding-left: 100px;
+}
+.container7{
+    margin-top: 50px;
+    background-color:#bcb4b4 
+}
+.container7 .footer{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    text-align: center;
+}
+.container7 .footer .client{
+    color: #0c5ed9;
+    font-weight: 600;
+}
+.end{
+  margin-top: 50px;
+  background-color: rgb(34, 33, 33);
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+
+.end-text ul{
+  display: flex;
+  list-style: none;
+  justify-content: center;
+}
+.end-text ul li{
+  margin: 5px;
+}
+.end-text ul li a{
+  color: rgb(179, 165, 165);
+  font-size: 20px; 
+}
+.end p{
+  color: white;
+  margin: 10px;
+  padding: 5px;
+}
+
+/* Mobile devices */
+
+@media (max-width: 600px) {
+  .container{
+    height: 50vh;
+  }
+  .content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .container .text {
+    width: 90%;
+    margin: 20px auto;
+    padding: 0;
+  }
+  .container button {
+    margin: 15px auto;
+    display: block;
+  }
+  .container2 .typing {
+    flex-direction: column;
+  }
+  .typing .img2 {
+    width: 100%;
+    height: auto;
+  }
+  .container2 .txt {
+    width: 90%;
+  }
+  .box-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .container3{
+    height: 1280px;
+  }
+  .container3 .box1 {
+    margin-bottom: 20px;
+  }
+  .container4 .contents {
+    flex-direction: column;
+    text-align: center;
+  }
+  .text h3 {
+    width: 90%;
+    font-size: 18px;
+    padding-left: 20px;
+  }
+  .contents .images {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contents .image1 img,
+  .contents .image2 img {
+    margin: 10px 0;
+    width: 80%;
+    height: auto;
+  }
+  .container5 .type {
+    grid-template-columns: 1fr;
+    padding-left: 0;
+    text-align: center;
+    padding-top: 90px;
+  }
+  .container5 .type p {
+    width: 90%;
+    margin: 10px auto;
+  }
+  .container6 .image3 {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: auto;
+  }
+  .container6 .image3 .pic1 {
+    padding: 0;
+    margin: 10px 0;
+    width: 80%;
+    height: auto;
+  }
+  .container7 .footer {
+    grid-template-columns: 1fr;
+  }
+  .end-text ul {
+    padding-right: 20px;
+  }
+}
+
+/* Responsive Code */
+ @media screen and (max-width: 1024px) {
+  .container {
+    height: 50vh;
+  }
+
+  .container .text {
+    width: 250px;
+    margin-left: 50px;
+  }
+
+  .container2 .typing {
+    flex-direction: column;
+  }
+
+  .container2 .typing .img2 {
+    width: 90%;
+    height: auto;
+  }
+
+  .container2 .txt {
+    width: 90%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .container3 {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .box-container {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .container3 .box1 {
+    width: 45%;
+  }
+}
+
